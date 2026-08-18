@@ -1,0 +1,26 @@
+# Build and Package files
+Aplikasi_Inventaris.jar
+/backend/target/
+/frontend/dist/
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+logs
+temp.log
+
+# Database and Uploads (Data should not be versioned)
+/database/
+/uploads/
+
+# Frontend dependencies
+/frontend/node_modules/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
